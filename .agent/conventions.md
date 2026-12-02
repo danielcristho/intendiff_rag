@@ -1,6 +1,7 @@
 # Conventions
 
 How code, comments, tests and commits are written in this repository.
+`CLAUDE.md` points here; when the two disagree, this file is right.
 
 ## Language
 

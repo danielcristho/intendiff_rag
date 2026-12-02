@@ -5,6 +5,7 @@
     "webcrack": "2.16.0"
   },
   "overrides": {
-    "undici": "^8.12.2"
+    "undici": "^8.12.2",
+    "tar": "^8.0.0"
   }
 }
