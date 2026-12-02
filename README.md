@@ -6,6 +6,10 @@
 Measures how a package's stated purpose and in-context reference examples shift
 what locally run language models flag as a malicious npm update.
 
+Code and data for the paper *Identifying malicious npm releases from version
+changes: an exploratory study of package purpose and reference examples with
+local language models*.
+
 ![IntentDiff-RAG pipeline](.agent/pipeline.svg)
 
 ## Highlights
